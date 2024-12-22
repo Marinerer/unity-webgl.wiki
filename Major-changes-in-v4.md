@@ -1,6 +1,6 @@
 # 📚 Documents
-> [v3.x Documents](https://github.com/Marinerer/unity-webgl/blob/v3.x/README.md)  
-> [v2.x Documents](https://github.com/Marinerer/unity-webgl/blob/v4.x/README.md)
+> [v3.x Documents](https://github.com/Marinerer/unity-webgl/blob/v3.5.6/README.md)  
+> [v2.x Documents](https://github.com/Marinerer/unity-webgl/blob/v2.x/README.md)
 
 ---
 
